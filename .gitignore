@@ -1,0 +1,25 @@
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### Logs ###
+*.log
+logs/
+
+### Environment and secrets ###
+.env
+.env.*
+!.env.example
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
